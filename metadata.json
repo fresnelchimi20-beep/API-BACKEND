@@ -1,0 +1,5 @@
+{
+  "name": "Blog API Backend - INF222",
+  "description": "Une API backend pour gérer un blog simple avec Node.js, Express et SQLite, incluant la documentation Swagger.",
+  "requestFramePermissions": []
+}
